@@ -1,0 +1,3 @@
+Algoritma,Silhouette_Score,Davies_Bouldin_Index
+K-Means,0.3653,0.9306
+K-Medoids (PAM),0.3463,0.956
